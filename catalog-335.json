@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T15:49:53+00:00",
+ "generated": "2026-11-30T19:40:47+00:00",
  "addons": [
   {
    "repo": "Aldori15/Questie",
@@ -11,13 +11,13 @@
    "website": "https://github.com/Aldori15/Questie",
    "stars": 73,
    "downloads": 0,
-   "updated": "2026-11-25T20:51:45Z",
+   "updated": "2026-11-30T07:37:02Z",
    "requires": [],
    "files": {
     "wotlk335": {
-     "fileId": "997751b604dff4babe51712a47175846b49b54c8",
-     "version": "2026-11-25 (997751b)",
-     "url": "https://github.com/Aldori15/Questie/archive/997751b604dff4babe51712a47175846b49b54c8.zip"
+     "fileId": "e95b313e589c3109d892ad15a62e8f8d6d7efd5a",
+     "version": "2026-11-30 (e95b313)",
+     "url": "https://github.com/Aldori15/Questie/archive/e95b313e589c3109d892ad15a62e8f8d6d7efd5a.zip"
     }
    }
   },
@@ -709,7 +709,7 @@
    "author": "s0h2x",
    "icon": "https://avatars.githubusercontent.com/u/33549022?v=4",
    "website": "https://github.com/s0h2x/Immersion-WotLK",
-   "stars": 68,
+   "stars": 69,
    "downloads": 0,
    "updated": "2024-11-06T06:53:37Z",
    "requires": [],
