@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T02:35:44+00:00",
+ "generated": "2026-12-16T17:31:06+00:00",
  "addons": [
   {
    "repo": "Aldori15/Questie",
@@ -9,7 +9,7 @@
    "author": "Aldori15",
    "icon": "https://avatars.githubusercontent.com/u/15916673?v=4",
    "website": "https://github.com/Aldori15/Questie",
-   "stars": 76,
+   "stars": 77,
    "downloads": 0,
    "updated": "2026-12-09T21:03:00Z",
    "requires": [],
@@ -169,7 +169,7 @@
    "author": "Ostoic",
    "icon": "https://avatars.githubusercontent.com/u/8475295?v=4",
    "website": "https://github.com/Ostoic/RaidBrowser",
-   "stars": 48,
+   "stars": 49,
    "downloads": 0,
    "updated": "2023-02-17T03:36:14Z",
    "requires": [],
