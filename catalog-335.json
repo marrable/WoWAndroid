@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T13:41:58+00:00",
+ "generated": "2026-12-20T12:47:38+00:00",
  "addons": [
   {
    "repo": "Aldori15/Questie",
@@ -29,15 +29,15 @@
    "author": "ErebusAres",
    "icon": "https://avatars.githubusercontent.com/u/3603760?v=4",
    "website": "https://github.com/ErebusAres/ZygorGuidesRemaster-3.3.5a_WOTLK",
-   "stars": 92,
+   "stars": 93,
    "downloads": 0,
-   "updated": "2026-12-02T20:14:36Z",
+   "updated": "2026-12-19T22:59:26Z",
    "requires": [],
    "files": {
     "wotlk335": {
-     "fileId": "b61654d7fa15bf07760875624cedd603b27217b2",
-     "version": "2026-12-02 (b61654d)",
-     "url": "https://github.com/ErebusAres/ZygorGuidesRemaster-3.3.5a_WOTLK/archive/b61654d7fa15bf07760875624cedd603b27217b2.zip"
+     "fileId": "a0b40073d92f0bae6d2e0c3bb74eef5abe801fa7",
+     "version": "2026-12-19 (a0b4007)",
+     "url": "https://github.com/ErebusAres/ZygorGuidesRemaster-3.3.5a_WOTLK/archive/a0b40073d92f0bae6d2e0c3bb74eef5abe801fa7.zip"
     }
    }
   },
@@ -89,7 +89,7 @@
    "author": "Zidras",
    "icon": "https://avatars.githubusercontent.com/u/10605951?v=4",
    "website": "https://github.com/Zidras/DBM-Warmane",
-   "stars": 241,
+   "stars": 242,
    "downloads": 0,
    "updated": "2026-11-02T19:11:40Z",
    "requires": [],
@@ -249,7 +249,7 @@
    "author": "ElvUI-WotLK",
    "icon": "https://avatars.githubusercontent.com/u/6401782?v=4",
    "website": "https://github.com/ElvUI-WotLK/ElvUI",
-   "stars": 489,
+   "stars": 490,
    "downloads": 0,
    "updated": "2022-10-26T15:52:08Z",
    "requires": [],
@@ -651,13 +651,13 @@
    "website": "https://github.com/ManneN1/GladiusEx-WotLK",
    "stars": 15,
    "downloads": 0,
-   "updated": "2026-11-07T22:42:39Z",
+   "updated": "2026-12-19T14:56:05Z",
    "requires": [],
    "files": {
     "wotlk335": {
-     "fileId": "dec7f117634479852f742a727e65084b666c1a37",
-     "version": "2026-11-07 (dec7f11)",
-     "url": "https://github.com/ManneN1/GladiusEx-WotLK/archive/dec7f117634479852f742a727e65084b666c1a37.zip"
+     "fileId": "156ce9cc5c0752791dc088343b64413a020785d7",
+     "version": "2026-12-19 (156ce9c)",
+     "url": "https://github.com/ManneN1/GladiusEx-WotLK/archive/156ce9cc5c0752791dc088343b64413a020785d7.zip"
     }
    }
   },
