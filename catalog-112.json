@@ -1,26 +1,6 @@
 {
- "generated": "2026-12-24T14:17:43+00:00",
+ "generated": "2026-12-25T14:14:14+00:00",
  "addons": [
-  {
-   "repo": "shagu/pfUI",
-   "name": "pfUI",
-   "summary": "A full interface replacement: unit frames, action bars, bags, chat and more.",
-   "category": "INTERFACE",
-   "author": "shagu",
-   "icon": "https://avatars.githubusercontent.com/u/11586807?v=4",
-   "website": "https://github.com/shagu/pfUI",
-   "stars": 398,
-   "downloads": 0,
-   "updated": "2025-08-28T10:10:33Z",
-   "requires": [],
-   "files": {
-    "vanilla112": {
-     "fileId": "b2f6df84a93a4ce6adbe1fd8f0372454795151f1",
-     "version": "2025-08-28 (b2f6df8)",
-     "url": "https://github.com/shagu/pfUI/archive/b2f6df84a93a4ce6adbe1fd8f0372454795151f1.zip"
-    }
-   }
-  },
   {
    "repo": "shagu/pfQuest",
    "name": "pfQuest",
@@ -64,26 +44,6 @@
    }
   },
   {
-   "repo": "shagu/ShaguTweaks",
-   "name": "ShaguTweaks",
-   "summary": "Small quality of life changes to the default interface, each one a switch.",
-   "category": "INTERFACE",
-   "author": "shagu",
-   "icon": "https://avatars.githubusercontent.com/u/11586807?v=4",
-   "website": "https://github.com/shagu/ShaguTweaks",
-   "stars": 103,
-   "downloads": 0,
-   "updated": "2025-08-15T07:50:16Z",
-   "requires": [],
-   "files": {
-    "vanilla112": {
-     "fileId": "7d670218a9b1e0a6a9a9062c0f458508398f2e48",
-     "version": "2025-08-15 (7d67021)",
-     "url": "https://github.com/shagu/ShaguTweaks/archive/7d670218a9b1e0a6a9a9062c0f458508398f2e48.zip"
-    }
-   }
-  },
-  {
    "repo": "shagu/ShaguDPS",
    "name": "ShaguDPS",
    "summary": "A light damage and healing meter.",
@@ -100,26 +60,6 @@
      "fileId": "79c25e60f9ab3f314d69bec3d3edcbf965b7c312",
      "version": "2025-07-25 (79c25e6)",
      "url": "https://github.com/shagu/ShaguDPS/archive/79c25e60f9ab3f314d69bec3d3edcbf965b7c312.zip"
-    }
-   }
-  },
-  {
-   "repo": "shagu/ShaguPlates",
-   "name": "ShaguPlates",
-   "summary": "Nameplates with health, cast bars and debuffs.",
-   "category": "UNIT_FRAMES",
-   "author": "shagu",
-   "icon": "https://avatars.githubusercontent.com/u/11586807?v=4",
-   "website": "https://github.com/shagu/ShaguPlates",
-   "stars": 50,
-   "downloads": 0,
-   "updated": "2025-06-05T22:18:39Z",
-   "requires": [],
-   "files": {
-    "vanilla112": {
-     "fileId": "9b2ebdf486864fea61a0bb8a5506cc88983ce37b",
-     "version": "2025-06-05 (9b2ebdf)",
-     "url": "https://github.com/shagu/ShaguPlates/archive/9b2ebdf486864fea61a0bb8a5506cc88983ce37b.zip"
     }
    }
   }
