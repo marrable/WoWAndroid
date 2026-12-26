@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T14:14:19+00:00",
+ "generated": "2026-12-26T13:39:04+00:00",
  "addons": [
   {
    "repo": "shagu/pfUI",
@@ -58,6 +58,26 @@
      "fileId": "79c25e60f9ab3f314d69bec3d3edcbf965b7c312",
      "version": "2025-07-25 (79c25e6)",
      "url": "https://github.com/shagu/ShaguDPS/archive/79c25e60f9ab3f314d69bec3d3edcbf965b7c312.zip"
+    }
+   }
+  },
+  {
+   "repo": "shagu/ShaguPlates",
+   "name": "ShaguPlates",
+   "summary": "Nameplates with health, cast bars and debuffs.",
+   "category": "UNIT_FRAMES",
+   "author": "shagu",
+   "icon": "https://avatars.githubusercontent.com/u/11586807?v=4",
+   "website": "https://github.com/shagu/ShaguPlates",
+   "stars": 50,
+   "downloads": 0,
+   "updated": "2025-06-05T22:18:39Z",
+   "requires": [],
+   "files": {
+    "tbc243": {
+     "fileId": "9b2ebdf486864fea61a0bb8a5506cc88983ce37b",
+     "version": "2025-06-05 (9b2ebdf)",
+     "url": "https://github.com/shagu/ShaguPlates/archive/9b2ebdf486864fea61a0bb8a5506cc88983ce37b.zip"
     }
    }
   }
