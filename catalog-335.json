@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T13:38:54+00:00",
+ "generated": "2026-12-27T13:53:06+00:00",
  "addons": [
   {
    "repo": "Aldori15/Questie",
@@ -9,7 +9,7 @@
    "author": "Aldori15",
    "icon": "https://avatars.githubusercontent.com/u/15916673?v=4",
    "website": "https://github.com/Aldori15/Questie",
-   "stars": 78,
+   "stars": 79,
    "downloads": 0,
    "updated": "2026-12-25T06:58:30Z",
    "requires": [],
@@ -18,86 +18,6 @@
      "fileId": "2ba3c63da6723631499b59a8cdd192b4f451f9ea",
      "version": "2026-12-25 (2ba3c63)",
      "url": "https://github.com/Aldori15/Questie/archive/2ba3c63da6723631499b59a8cdd192b4f451f9ea.zip"
-    }
-   }
-  },
-  {
-   "repo": "ErebusAres/ZygorGuidesRemaster-3.3.5a_WOTLK",
-   "name": "Zygor Guides",
-   "summary": "Step-by-step leveling guides with waypoints.",
-   "category": "QUESTS",
-   "author": "ErebusAres",
-   "icon": "https://avatars.githubusercontent.com/u/3603760?v=4",
-   "website": "https://github.com/ErebusAres/ZygorGuidesRemaster-3.3.5a_WOTLK",
-   "stars": 93,
-   "downloads": 0,
-   "updated": "2026-12-26T00:15:38Z",
-   "requires": [],
-   "files": {
-    "wotlk335": {
-     "fileId": "f0a4ed19904743132af9618cd663eecebbf1817c",
-     "version": "2026-12-26 (f0a4ed1)",
-     "url": "https://github.com/ErebusAres/ZygorGuidesRemaster-3.3.5a_WOTLK/archive/f0a4ed19904743132af9618cd663eecebbf1817c.zip"
-    }
-   }
-  },
-  {
-   "repo": "anzz1/Carbonite-3.3.5",
-   "name": "Carbonite",
-   "summary": "Map, quest helper and minimap replacement in one.",
-   "category": "MAP",
-   "author": "anzz1",
-   "icon": "https://avatars.githubusercontent.com/u/13628128?v=4",
-   "website": "https://github.com/anzz1/Carbonite-3.3.5",
-   "stars": 5,
-   "downloads": 0,
-   "updated": "2025-10-19T01:41:56Z",
-   "requires": [],
-   "files": {
-    "wotlk335": {
-     "fileId": "ca4254e623d987a5f7c6d57f9efd86a6eaf0a4b2",
-     "version": "2025-10-19 (ca4254e)",
-     "url": "https://github.com/anzz1/Carbonite-3.3.5/archive/ca4254e623d987a5f7c6d57f9efd86a6eaf0a4b2.zip"
-    }
-   }
-  },
-  {
-   "repo": "s0h2x/pretty_minimap",
-   "name": "pretty_minimap",
-   "summary": "A cleaner, square minimap.",
-   "category": "MAP",
-   "author": "s0h2x",
-   "icon": "https://avatars.githubusercontent.com/u/33549022?v=4",
-   "website": "https://github.com/s0h2x/pretty_minimap",
-   "stars": 26,
-   "downloads": 0,
-   "updated": "2023-04-19T06:14:09Z",
-   "requires": [],
-   "files": {
-    "wotlk335": {
-     "fileId": "fed230049292ec5c19fe27495b4c76832761d301",
-     "version": "2023-04-19 (fed2300)",
-     "url": "https://github.com/s0h2x/pretty_minimap/archive/fed230049292ec5c19fe27495b4c76832761d301.zip"
-    }
-   }
-  },
-  {
-   "repo": "Zidras/DBM-Warmane",
-   "name": "Deadly Boss Mods (Warmane)",
-   "summary": "Boss warnings and timers, kept up to date for Warmane.",
-   "category": "RAIDS",
-   "author": "Zidras",
-   "icon": "https://avatars.githubusercontent.com/u/10605951?v=4",
-   "website": "https://github.com/Zidras/DBM-Warmane",
-   "stars": 241,
-   "downloads": 0,
-   "updated": "2026-12-22T20:27:07Z",
-   "requires": [],
-   "files": {
-    "wotlk335": {
-     "fileId": "2720fc0a583fa4e4c98d44d920623c645b10c16a",
-     "version": "2026-12-22 (2720fc0)",
-     "url": "https://github.com/Zidras/DBM-Warmane/archive/2720fc0a583fa4e4c98d44d920623c645b10c16a.zip"
     }
    }
   },
@@ -122,86 +42,6 @@
    }
   },
   {
-   "repo": "ExoJdi/Method-Raid-Tools-3.3.5a",
-   "name": "Method Raid Tools",
-   "summary": "Raid cooldowns, notes and raid checks.",
-   "category": "RAIDS",
-   "author": "ExoJdi",
-   "icon": "https://avatars.githubusercontent.com/u/41266623?v=4",
-   "website": "https://github.com/ExoJdi/Method-Raid-Tools-3.3.5a",
-   "stars": 21,
-   "downloads": 0,
-   "updated": "2026-06-10T23:25:24Z",
-   "requires": [],
-   "files": {
-    "wotlk335": {
-     "fileId": "55ee4a9d7425911842028b1beafabc23a090d235",
-     "version": "2026-06-10 (55ee4a9)",
-     "url": "https://github.com/ExoJdi/Method-Raid-Tools-3.3.5a/archive/55ee4a9d7425911842028b1beafabc23a090d235.zip"
-    }
-   }
-  },
-  {
-   "repo": "bkader/KRU-WoTLK",
-   "name": "Kader's Raid Utilities",
-   "summary": "Raid utilities such as consumable checks and announcements.",
-   "category": "RAIDS",
-   "author": "bkader",
-   "icon": "https://avatars.githubusercontent.com/u/4732702?v=4",
-   "website": "https://github.com/bkader/KRU-WoTLK",
-   "stars": 6,
-   "downloads": 0,
-   "updated": "2022-05-25T16:59:31Z",
-   "requires": [],
-   "files": {
-    "wotlk335": {
-     "fileId": "2282c3c4be9acebc4d76a554abf49685af42b555",
-     "version": "2022-05-25 (2282c3c)",
-     "url": "https://github.com/bkader/KRU-WoTLK/archive/2282c3c4be9acebc4d76a554abf49685af42b555.zip"
-    }
-   }
-  },
-  {
-   "repo": "Ostoic/RaidBrowser",
-   "name": "RaidBrowser",
-   "summary": "Lists raid groups advertised in chat on Warmane.",
-   "category": "RAIDS",
-   "author": "Ostoic",
-   "icon": "https://avatars.githubusercontent.com/u/8475295?v=4",
-   "website": "https://github.com/Ostoic/RaidBrowser",
-   "stars": 49,
-   "downloads": 0,
-   "updated": "2023-02-17T03:36:14Z",
-   "requires": [],
-   "files": {
-    "wotlk335": {
-     "fileId": "2b6066ef92a6a683b7d79ac8e9fc09885199ec96",
-     "version": "2023-02-17 (2b6066e)",
-     "url": "https://github.com/Ostoic/RaidBrowser/archive/2b6066ef92a6a683b7d79ac8e9fc09885199ec96.zip"
-    }
-   }
-  },
-  {
-   "repo": "bkader/Skada-WoTLK",
-   "name": "Skada",
-   "summary": "Lightweight, modular damage and healing meter.",
-   "category": "COMBAT",
-   "author": "bkader",
-   "icon": "https://avatars.githubusercontent.com/u/4732702?v=4",
-   "website": "https://github.com/bkader/Skada-WoTLK",
-   "stars": 146,
-   "downloads": 0,
-   "updated": "2024-03-23T11:26:17Z",
-   "requires": [],
-   "files": {
-    "wotlk335": {
-     "fileId": "5653a241a7a97a5988280d916ff3a9e31ec55948",
-     "version": "2024-03-23 (5653a24)",
-     "url": "https://github.com/bkader/Skada-WoTLK/archive/5653a241a7a97a5988280d916ff3a9e31ec55948.zip"
-    }
-   }
-  },
-  {
    "repo": "Bunny67/Details-WotLK",
    "name": "Details!",
    "summary": "Damage meter with detailed breakdowns and graphs.",
@@ -218,46 +58,6 @@
      "fileId": "97e1cac2e4b5f68a3572f2f4872c9422759a1bca",
      "version": "2021-04-12 (97e1cac)",
      "url": "https://github.com/Bunny67/Details-WotLK/archive/97e1cac2e4b5f68a3572f2f4872c9422759a1bca.zip"
-    }
-   }
-  },
-  {
-   "repo": "hypopheria2k/xCT_Plus_wotlk",
-   "name": "xCT+",
-   "summary": "Scrolling combat text you can configure.",
-   "category": "COMBAT",
-   "author": "hypopheria2k",
-   "icon": "https://avatars.githubusercontent.com/u/242176551?v=4",
-   "website": "https://github.com/hypopheria2k/xCT_Plus_wotlk",
-   "stars": 9,
-   "downloads": 0,
-   "updated": "2026-05-01T17:48:27Z",
-   "requires": [],
-   "files": {
-    "wotlk335": {
-     "fileId": "8c9969e0893f67edb373e292b5e04d83dc4e4c96",
-     "version": "2026-05-01 (8c9969e)",
-     "url": "https://github.com/hypopheria2k/xCT_Plus_wotlk/archive/8c9969e0893f67edb373e292b5e04d83dc4e4c96.zip"
-    }
-   }
-  },
-  {
-   "repo": "ElvUI-WotLK/ElvUI",
-   "name": "ElvUI",
-   "summary": "Complete user interface replacement.",
-   "category": "INTERFACE",
-   "author": "ElvUI-WotLK",
-   "icon": "https://avatars.githubusercontent.com/u/6401782?v=4",
-   "website": "https://github.com/ElvUI-WotLK/ElvUI",
-   "stars": 491,
-   "downloads": 0,
-   "updated": "2022-10-26T15:52:08Z",
-   "requires": [],
-   "files": {
-    "wotlk335": {
-     "fileId": "58ea24f7979740221389ce09685eb445723a6346",
-     "version": "2022-10-26 (58ea24f)",
-     "url": "https://github.com/ElvUI-WotLK/ElvUI/archive/58ea24f7979740221389ce09685eb445723a6346.zip"
     }
    }
   },
@@ -322,26 +122,6 @@
    }
   },
   {
-   "repo": "RomanSpector/CompactRaidFrame",
-   "name": "Compact Raid Frames",
-   "summary": "Party and raid frames from later expansions, with dispel and role icons.",
-   "category": "UNIT_FRAMES",
-   "author": "RomanSpector",
-   "icon": "https://avatars.githubusercontent.com/u/57856647?v=4",
-   "website": "https://github.com/RomanSpector/CompactRaidFrame",
-   "stars": 44,
-   "downloads": 0,
-   "updated": "2026-02-09T18:05:04Z",
-   "requires": [],
-   "files": {
-    "wotlk335": {
-     "fileId": "2081b1678f06b649b92f42f5238043b3b145cc1a",
-     "version": "2026-02-09 (2081b16)",
-     "url": "https://github.com/RomanSpector/CompactRaidFrame/archive/2081b1678f06b649b92f42f5238043b3b145cc1a.zip"
-    }
-   }
-  },
-  {
    "repo": "RomanSpector/LossOfControl",
    "name": "Loss of Control Alerts",
    "summary": "A centered alert with a timer when you are stunned, feared, silenced or rooted.",
@@ -358,46 +138,6 @@
      "fileId": "319c43339585c4221148000d325c633ab6db7672",
      "version": "2023-12-16 (319c433)",
      "url": "https://github.com/RomanSpector/LossOfControl/archive/319c43339585c4221148000d325c633ab6db7672.zip"
-    }
-   }
-  },
-  {
-   "repo": "bkader/Grid2-WoTLK",
-   "name": "Grid2",
-   "summary": "Compact party and raid frames for healers.",
-   "category": "UNIT_FRAMES",
-   "author": "bkader",
-   "icon": "https://avatars.githubusercontent.com/u/4732702?v=4",
-   "website": "https://github.com/bkader/Grid2-WoTLK",
-   "stars": 28,
-   "downloads": 0,
-   "updated": "2022-10-04T04:33:28Z",
-   "requires": [],
-   "files": {
-    "wotlk335": {
-     "fileId": "fc8d5e139b9490236b6676e1d891f98bfe4b2a10",
-     "version": "2022-10-04 (fc8d5e1)",
-     "url": "https://github.com/bkader/Grid2-WoTLK/archive/fc8d5e139b9490236b6676e1d891f98bfe4b2a10.zip"
-    }
-   }
-  },
-  {
-   "repo": "bkader/TidyPlates_WoTLK",
-   "name": "Tidy Plates",
-   "summary": "Cleaner, themeable nameplates.",
-   "category": "UNIT_FRAMES",
-   "author": "bkader",
-   "icon": "https://avatars.githubusercontent.com/u/4732702?v=4",
-   "website": "https://github.com/bkader/TidyPlates_WoTLK",
-   "stars": 52,
-   "downloads": 0,
-   "updated": "2022-08-07T15:20:35Z",
-   "requires": [],
-   "files": {
-    "wotlk335": {
-     "fileId": "a668fc23d329356ad6e808fc084fd0f4094b43e3",
-     "version": "2022-08-07 (a668fc2)",
-     "url": "https://github.com/bkader/TidyPlates_WoTLK/archive/a668fc23d329356ad6e808fc084fd0f4094b43e3.zip"
     }
    }
   },
@@ -442,86 +182,6 @@
    }
   },
   {
-   "repo": "NoM0Re/OmniCC-WotLK",
-   "name": "OmniCC",
-   "summary": "Cooldown numbers on buttons and icons.",
-   "category": "BUFFS",
-   "author": "NoM0Re",
-   "icon": "https://avatars.githubusercontent.com/u/1629787?v=4",
-   "website": "https://github.com/NoM0Re/OmniCC-WotLK",
-   "stars": 16,
-   "downloads": 0,
-   "updated": "2026-11-21T06:36:05Z",
-   "requires": [],
-   "files": {
-    "wotlk335": {
-     "fileId": "e531c1d073df94752b62dd12e7dfdf03bc02100e",
-     "version": "2026-11-21 (e531c1d)",
-     "url": "https://github.com/NoM0Re/OmniCC-WotLK/archive/e531c1d073df94752b62dd12e7dfdf03bc02100e.zip"
-    }
-   }
-  },
-  {
-   "repo": "bkader/TellMeWhen_3.3.5",
-   "name": "TellMeWhen",
-   "summary": "Icons that show when cooldowns, buffs and procs are up.",
-   "category": "BUFFS",
-   "author": "bkader",
-   "icon": "https://avatars.githubusercontent.com/u/4732702?v=4",
-   "website": "https://github.com/bkader/TellMeWhen_3.3.5",
-   "stars": 19,
-   "downloads": 0,
-   "updated": "2022-08-07T15:34:43Z",
-   "requires": [],
-   "files": {
-    "wotlk335": {
-     "fileId": "f02014b9b325bc25ea434c3da88783c8dd3d800c",
-     "version": "2022-08-07 (f02014b)",
-     "url": "https://github.com/bkader/TellMeWhen_3.3.5/archive/f02014b9b325bc25ea434c3da88783c8dd3d800c.zip"
-    }
-   }
-  },
-  {
-   "repo": "RichSteini/Bagnon-3.3.5",
-   "name": "Bagnon",
-   "summary": "One bag window with search and sorting.",
-   "category": "BAGS",
-   "author": "RichSteini",
-   "icon": "https://avatars.githubusercontent.com/u/50737013?v=4",
-   "website": "https://github.com/RichSteini/Bagnon-3.3.5",
-   "stars": 33,
-   "downloads": 0,
-   "updated": "2023-10-18T18:56:57Z",
-   "requires": [],
-   "files": {
-    "wotlk335": {
-     "fileId": "27a08f89819311d772e7ec7a71a41eafb813f122",
-     "version": "2023-10-18 (27a08f8)",
-     "url": "https://github.com/RichSteini/Bagnon-3.3.5/archive/27a08f89819311d772e7ec7a71a41eafb813f122.zip"
-    }
-   }
-  },
-  {
-   "repo": "Sattva-108/AdiBags-WoTLK-3.3.5",
-   "name": "AdiBags",
-   "summary": "Bags sorted into categories automatically.",
-   "category": "BAGS",
-   "author": "Sattva-108",
-   "icon": "https://avatars.githubusercontent.com/u/74269253?v=4",
-   "website": "https://github.com/Sattva-108/AdiBags",
-   "stars": 35,
-   "downloads": 0,
-   "updated": "2025-07-09T20:17:31Z",
-   "requires": [],
-   "files": {
-    "wotlk335": {
-     "fileId": "d8b49ed56ddf81825ab2a4bc22c08fb7a0d59eed",
-     "version": "2025-07-09 (d8b49ed)",
-     "url": "https://github.com/Sattva-108/AdiBags-WoTLK-3.3.5/archive/d8b49ed56ddf81825ab2a4bc22c08fb7a0d59eed.zip"
-    }
-   }
-  },
-  {
    "repo": "alchem1ster/WotLK-Auctionator",
    "name": "Auctionator",
    "summary": "Faster auction house buying and selling.",
@@ -562,66 +222,6 @@
    }
   },
   {
-   "repo": "NoM0Re/PallyPower-Improved-3.3.5",
-   "name": "PallyPower",
-   "summary": "Paladin blessing and aura assignments for groups.",
-   "category": "CLASS",
-   "author": "NoM0Re",
-   "icon": "https://avatars.githubusercontent.com/u/1629787?v=4",
-   "website": "https://github.com/NoM0Re/PallyPower-Improved-3.3.5",
-   "stars": 34,
-   "downloads": 0,
-   "updated": "2026-10-08T00:08:16Z",
-   "requires": [],
-   "files": {
-    "wotlk335": {
-     "fileId": "8a87a53bb16ff680e5a2bff0977385235e7553a2",
-     "version": "2026-10-08 (8a87a53)",
-     "url": "https://github.com/NoM0Re/PallyPower-Improved-3.3.5/archive/8a87a53bb16ff680e5a2bff0977385235e7553a2.zip"
-    }
-   }
-  },
-  {
-   "repo": "bkader/EclipseBar-WotLK",
-   "name": "EclipseBar",
-   "summary": "Eclipse tracker for balance druids.",
-   "category": "CLASS",
-   "author": "bkader",
-   "icon": "https://avatars.githubusercontent.com/u/4732702?v=4",
-   "website": "https://github.com/bkader/EclipseBar-WotLK",
-   "stars": 4,
-   "downloads": 0,
-   "updated": "2022-08-07T15:29:58Z",
-   "requires": [],
-   "files": {
-    "wotlk335": {
-     "fileId": "c42b6a82a75abbdb17bb3eb322a5b67fb97d1d53",
-     "version": "2022-08-07 (c42b6a8)",
-     "url": "https://github.com/bkader/EclipseBar-WotLK/archive/c42b6a82a75abbdb17bb3eb322a5b67fb97d1d53.zip"
-    }
-   }
-  },
-  {
-   "repo": "Arcitec/GearScoreLite_Reborn",
-   "name": "GearScoreLite: Reborn",
-   "summary": "Gear score in tooltips and the inspect window.",
-   "category": "TOOLTIPS",
-   "author": "Arcitec",
-   "icon": "https://avatars.githubusercontent.com/u/38923130?v=4",
-   "website": "https://github.com/Arcitec/GearScoreLite_Reborn",
-   "stars": 16,
-   "downloads": 0,
-   "updated": "2024-06-27T18:27:43Z",
-   "requires": [],
-   "files": {
-    "wotlk335": {
-     "fileId": "a396cdc93894bca2cab351627c97996253f86236",
-     "version": "2024-06-27 (a396cdc)",
-     "url": "https://github.com/Arcitec/GearScoreLite_Reborn/archive/a396cdc93894bca2cab351627c97996253f86236.zip"
-    }
-   }
-  },
-  {
    "repo": "Einherjarn/RatingBuster-3.3.5",
    "name": "RatingBuster",
    "summary": "Converts item ratings into stat changes in tooltips.",
@@ -642,86 +242,6 @@
    }
   },
   {
-   "repo": "ManneN1/GladiusEx-WotLK",
-   "name": "GladiusEx",
-   "summary": "Arena enemy frames with cooldowns and trinkets.",
-   "category": "PVP",
-   "author": "ManneN1",
-   "icon": "https://avatars.githubusercontent.com/u/16864855?v=4",
-   "website": "https://github.com/ManneN1/GladiusEx-WotLK",
-   "stars": 15,
-   "downloads": 0,
-   "updated": "2026-12-23T08:51:49Z",
-   "requires": [],
-   "files": {
-    "wotlk335": {
-     "fileId": "b8f8c6a09dca97e904514272da6164b7fe78fcf6",
-     "version": "2026-12-23 (b8f8c6a)",
-     "url": "https://github.com/ManneN1/GladiusEx-WotLK/archive/b8f8c6a09dca97e904514272da6164b7fe78fcf6.zip"
-    }
-   }
-  },
-  {
-   "repo": "KhalGH/BattleGroundHealers-WotLK",
-   "name": "BattleGroundHealers",
-   "summary": "Marks enemy healers in battlegrounds.",
-   "category": "PVP",
-   "author": "KhalGH",
-   "icon": "https://avatars.githubusercontent.com/u/111320187?v=4",
-   "website": "https://github.com/KhalGH/BattleGroundHealers-WotLK",
-   "stars": 14,
-   "downloads": 0,
-   "updated": "2026-11-06T09:23:56Z",
-   "requires": [],
-   "files": {
-    "wotlk335": {
-     "fileId": "94189954e1e406a787102e0fb8e4338ccffccf98",
-     "version": "2026-11-06 (9418995)",
-     "url": "https://github.com/KhalGH/BattleGroundHealers-WotLK/archive/94189954e1e406a787102e0fb8e4338ccffccf98.zip"
-    }
-   }
-  },
-  {
-   "repo": "Arcitec/STFU_Chat_Filter",
-   "name": "STFU Chat Filter",
-   "summary": "Filters spam and gold sellers out of chat.",
-   "category": "CHAT",
-   "author": "Arcitec",
-   "icon": "https://avatars.githubusercontent.com/u/38923130?v=4",
-   "website": "https://github.com/Arcitec/STFU_Chat_Filter",
-   "stars": 5,
-   "downloads": 0,
-   "updated": "2024-06-04T18:46:15Z",
-   "requires": [],
-   "files": {
-    "wotlk335": {
-     "fileId": "df3fb1e70789e746eb8e495f13ddf862351c8cb2",
-     "version": "2024-06-04 (df3fb1e)",
-     "url": "https://github.com/Arcitec/STFU_Chat_Filter/archive/df3fb1e70789e746eb8e495f13ddf862351c8cb2.zip"
-    }
-   }
-  },
-  {
-   "repo": "s0h2x/Immersion-WotLK",
-   "name": "Immersion",
-   "summary": "Full-screen quest dialogs with the speaking NPC.",
-   "category": "QUESTS",
-   "author": "s0h2x",
-   "icon": "https://avatars.githubusercontent.com/u/33549022?v=4",
-   "website": "https://github.com/s0h2x/Immersion-WotLK",
-   "stars": 69,
-   "downloads": 0,
-   "updated": "2024-11-06T06:53:37Z",
-   "requires": [],
-   "files": {
-    "wotlk335": {
-     "fileId": "e0b208b2ae38b3ccfd2b682689021bba7523395f",
-     "version": "2024-11-06 (e0b208b)",
-     "url": "https://github.com/s0h2x/Immersion-WotLK/archive/e0b208b2ae38b3ccfd2b682689021bba7523395f.zip"
-    }
-   }
-  },
-  {
    "repo": "GetLocalPlayer/DressMe",
    "name": "DressMe",
    "summary": "Try on items and save outfits in a dressing room.",
@@ -738,26 +258,6 @@
      "fileId": "6b94a86251f3e2669d88216b7d81bb8e962d2bcd",
      "version": "2021-05-13 (6b94a86)",
      "url": "https://github.com/GetLocalPlayer/DressMe/archive/6b94a86251f3e2669d88216b7d81bb8e962d2bcd.zip"
-    }
-   }
-  },
-  {
-   "repo": "s0h2x/Equipence",
-   "name": "Equipence",
-   "summary": "Item levels and quality on the character window.",
-   "category": "INTERFACE",
-   "author": "s0h2x",
-   "icon": "https://avatars.githubusercontent.com/u/33549022?v=4",
-   "website": "https://github.com/s0h2x/Equipence",
-   "stars": 6,
-   "downloads": 0,
-   "updated": "2026-05-10T01:22:08Z",
-   "requires": [],
-   "files": {
-    "wotlk335": {
-     "fileId": "c18cf61ea2de1df52e71fc4d6289e18a468de4ed",
-     "version": "2026-05-10 (c18cf61)",
-     "url": "https://github.com/s0h2x/Equipence/archive/c18cf61ea2de1df52e71fc4d6289e18a468de4ed.zip"
     }
    }
   },
