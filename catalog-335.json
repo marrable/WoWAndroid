@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T14:40:21+00:00",
+ "generated": "2026-12-31T14:51:48+00:00",
  "addons": [
   {
    "repo": "Aldori15/Questie",
@@ -278,26 +278,6 @@
      "fileId": "1a7a1a477941019c9320676341c6de65efd3e0e2",
      "version": "2022-05-25 (1a7a1a4)",
      "url": "https://github.com/bkader/Dominos/archive/1a7a1a477941019c9320676341c6de65efd3e0e2.zip"
-    }
-   }
-  },
-  {
-   "repo": "sirus-addons/MoveAnything",
-   "name": "MoveAnything",
-   "summary": "Move, scale and hide any frame in the interface.",
-   "category": "INTERFACE",
-   "author": "sirus-addons",
-   "icon": "https://avatars.githubusercontent.com/u/43137656?v=4",
-   "website": "https://github.com/sirus-addons/MoveAnything",
-   "stars": 10,
-   "downloads": 0,
-   "updated": "2026-11-17T18:40:37Z",
-   "requires": [],
-   "files": {
-    "wotlk335": {
-     "fileId": "3c29318a2052bbd836916bcb9c419b874b6293b4",
-     "version": "2026-11-17 (3c29318)",
-     "url": "https://github.com/sirus-addons/MoveAnything/archive/3c29318a2052bbd836916bcb9c419b874b6293b4.zip"
     }
    }
   },
