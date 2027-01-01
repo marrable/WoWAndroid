@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T14:51:48+00:00",
+ "generated": "2027-01-01T15:18:14+00:00",
  "addons": [
   {
    "repo": "Aldori15/Questie",
@@ -11,13 +11,13 @@
    "website": "https://github.com/Aldori15/Questie",
    "stars": 81,
    "downloads": 0,
-   "updated": "2026-12-29T21:15:45Z",
+   "updated": "2027-01-01T07:46:32Z",
    "requires": [],
    "files": {
     "wotlk335": {
-     "fileId": "65fd4ab0750b488aa15d42c8c04ada3cf28146c5",
-     "version": "2026-12-29 (65fd4ab)",
-     "url": "https://github.com/Aldori15/Questie/archive/65fd4ab0750b488aa15d42c8c04ada3cf28146c5.zip"
+     "fileId": "202284987bff8ed03dece61ee338f18bb106cb66",
+     "version": "2027-01-01 (2022849)",
+     "url": "https://github.com/Aldori15/Questie/archive/202284987bff8ed03dece61ee338f18bb106cb66.zip"
     }
    }
   },
@@ -89,7 +89,7 @@
    "author": "Zidras",
    "icon": "https://avatars.githubusercontent.com/u/10605951?v=4",
    "website": "https://github.com/Zidras/DBM-Warmane",
-   "stars": 241,
+   "stars": 242,
    "downloads": 0,
    "updated": "2026-12-22T20:27:07Z",
    "requires": [],
