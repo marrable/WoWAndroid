@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T15:18:14+00:00",
+ "generated": "2027-01-02T14:00:04+00:00",
  "addons": [
   {
    "repo": "Aldori15/Questie",
@@ -9,15 +9,15 @@
    "author": "Aldori15",
    "icon": "https://avatars.githubusercontent.com/u/15916673?v=4",
    "website": "https://github.com/Aldori15/Questie",
-   "stars": 81,
+   "stars": 83,
    "downloads": 0,
-   "updated": "2027-01-01T07:46:32Z",
+   "updated": "2027-01-02T07:55:19Z",
    "requires": [],
    "files": {
     "wotlk335": {
-     "fileId": "202284987bff8ed03dece61ee338f18bb106cb66",
-     "version": "2027-01-01 (2022849)",
-     "url": "https://github.com/Aldori15/Questie/archive/202284987bff8ed03dece61ee338f18bb106cb66.zip"
+     "fileId": "dc24d20bd2d9a8588e4c1530d8ba485fa335aeb9",
+     "version": "2027-01-02 (dc24d20)",
+     "url": "https://github.com/Aldori15/Questie/archive/dc24d20bd2d9a8588e4c1530d8ba485fa335aeb9.zip"
     }
    }
   },
@@ -31,13 +31,13 @@
    "website": "https://github.com/ErebusAres/ZygorGuidesRemaster-3.3.5a_WOTLK",
    "stars": 94,
    "downloads": 0,
-   "updated": "2026-12-27T17:34:01Z",
+   "updated": "2027-01-02T05:52:29Z",
    "requires": [],
    "files": {
     "wotlk335": {
-     "fileId": "e5acb8259c8a448cf1d32b39ceebb36f73a0a111",
-     "version": "2026-12-27 (e5acb82)",
-     "url": "https://github.com/ErebusAres/ZygorGuidesRemaster-3.3.5a_WOTLK/archive/e5acb8259c8a448cf1d32b39ceebb36f73a0a111.zip"
+     "fileId": "927a62ac456c764aa4e0189e7af7bf7a37e3ac42",
+     "version": "2027-01-02 (927a62a)",
+     "url": "https://github.com/ErebusAres/ZygorGuidesRemaster-3.3.5a_WOTLK/archive/927a62ac456c764aa4e0189e7af7bf7a37e3ac42.zip"
     }
    }
   },
